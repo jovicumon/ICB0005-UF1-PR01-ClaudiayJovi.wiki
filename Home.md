@@ -6,41 +6,23 @@ Este proyecto está dedicado a explorar los lenguajes de programación **JAVA**,
 
 ## 📚 Índice de Contenidos
 1. [Lenguajes de Programación](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/tree/main/docs)
-2. [Herramientas de Desarrollo](#-herramientas-de-desarrollo)
-3. [Guías y Tutoriales](#-guías-y-tutoriales)
-4. [Ejemplos de Código](#-ejemplos-de-código)
-5. [Recursos Adicionales](#-recursos-adicionales)
+2. [Herramientas de Desarrollo JAVA](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JAVA.md#5-ides-y-herramientas)
+3. [Herramientas de Desarrollo JavaScript](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JavaScript.md#5-ides-y-herramientas)
+4. [Herramientas de Desarrollo Python](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/Python.md#5-ides-y-editores-de-c%C3%B3digo)
+5. [Ejemplos de Código](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/tree/main/src)
 
 ---
 
 ## 🐍 Lenguajes de Programación
-- **[Python](Python)**: Historia, características, curiosidades y aplicaciones.
-- **[Java](Java)**: Orígenes, tipado, paradigmas y casos de uso.
-
----
-
-## 🛠️ Herramientas de Desarrollo
-- **[IDEs y Editores de Código](IDEs)**: PyCharm, VS Code, Jupyter Notebook y Spyder.
-- **[Frameworks](Frameworks)**: Django, Flask, FastAPI y Spring Boot.
-
----
-
-## 📖 Guías y Tutoriales
-- **[Configuración de Entornos](Guías#configuración-de-entornos)**: Instalación de Python, Java y herramientas.
-- **[Primeros Pasos](Guías#primeros-pasos)**: Ejecutar un script en Python o Java.
+- **[Java](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JAVA.md#java-un-lenguaje-robusto-y-multiprop%C3%B3sito)**
+- **[Python](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/Python.md#python-un-lenguaje-vers%C3%A1til-y-poderoso)**
+- **[JavaScript](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JavaScript.md#javascript-un-lenguaje-din%C3%A1mico-y-vers%C3%A1til)**
 
 ---
 
 ## 💻 Ejemplos de Código
-- **[Ejemplos Básicos](Ejemplos)**: Hola Mundo, condicionales, bucles y funciones.
-- **[Ejemplos Avanzados](Ejemplos-Avanzados)**: POO, APIs y visualización de datos.
-
----
-
-## 🔗 Recursos Adicionales
-- [Documentación Oficial de Python](https://docs.python.org/3/)
-- [Documentación Oficial de Java](https://docs.oracle.com/javase/8/docs/)
-- [Repositorio del Proyecto](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi)
+- **[Ejemplos Python](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/src/JavaScriptCode.md#javascript-ejemplos-b%C3%A1sicos)**
+- **[Ejemplos JavaScript](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/src/JavaScriptCode.md#javascript-ejemplos-b%C3%A1sicos)**
 
 ---
 
