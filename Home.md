@@ -1,6 +1,6 @@
 # 🚀 Bienvenido a la Wiki del Proyecto ICB0005-UF1-PR01-ClaudiayJovi
 
-Este proyecto está dedicado a explorar los lenguajes de programación **JAVA**, **Python** y **JavaScript**, así como las herramientas, frameworks y curiosidades asociadas. Aquí encontrarás documentación detallada, ejemplos de código y guías prácticas.
+Este proyecto está dedicado a explorar los lenguajes de programación **JAVA**, **Python** y **JavaScript**, así como las herramientas, frameworks y curiosidades asociadas, documentación detallada y ejemplos de código.
 
 ---
 
@@ -15,14 +15,28 @@ Este proyecto está dedicado a explorar los lenguajes de programación **JAVA**,
 
 ## 🐍 Lenguajes de Programación
 - **[Java](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JAVA.md#java-un-lenguaje-robusto-y-multiprop%C3%B3sito)**
-- **[Python](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/Python.md#python-un-lenguaje-vers%C3%A1til-y-poderoso)**
 - **[JavaScript](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JavaScript.md#javascript-un-lenguaje-din%C3%A1mico-y-vers%C3%A1til)**
+- **[Python](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/Python.md#python-un-lenguaje-vers%C3%A1til-y-poderoso)**
+
+---
+
+## 🛠️ Frameworks
+- **[Java](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JAVA.md#6-frameworks-y-bibliotecas)**
+- **[JavaScript](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JavaScript.md#6-frameworks-y-bibliotecas)**
+- **[Python](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/Python.md#6-frameworks)**
+
+---
+
+## ❓ Curiosidades
+- **[Java](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JAVA.md#4-curiosidades)**
+- **[JavaScript](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/JavaScript.md#4-curiosidades)**
+- **[Python](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/docs/Python.md#4-curiosidades)**
 
 ---
 
 ## 💻 Ejemplos de Código
-- **[Ejemplos Python](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/src/JavaScriptCode.md#javascript-ejemplos-b%C3%A1sicos)**
 - **[Ejemplos JavaScript](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/src/JavaScriptCode.md#javascript-ejemplos-b%C3%A1sicos)**
+- **[Ejemplos Python](https://github.com/jovicumon/ICB0005-UF1-PR01-ClaudiayJovi/blob/main/src/JavaScriptCode.md#javascript-ejemplos-b%C3%A1sicos)**
 
 ---
 
