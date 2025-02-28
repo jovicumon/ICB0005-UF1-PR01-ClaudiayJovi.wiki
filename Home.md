@@ -40,4 +40,7 @@ Este proyecto está dedicado a explorar los lenguajes de programación **JAVA**,
 
 ---
 
+*Realizado por:*
+*Claudia Hernández Colomer*
+*Jose Vicente Cucarella Montell*
 *¡Explora las secciones y sumérgete en el mundo de la programación!* 🎉
